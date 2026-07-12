@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)file:///C:/Users/SANCAKTAR/Downloads/privacy-policy.html -->
+<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizlilik Politikası — Benim Kuaförüm</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --text-secondary: #8b949e;
+    --gold: #c8a96e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  header .icon { font-size: 40px; margin-bottom: 8px; }
+  h1 {
+    color: var(--gold);
+    font-size: 26px;
+    margin: 0 0 6px;
+  }
+  header p { color: var(--text-secondary); font-size: 14px; margin: 0; }
+  h2 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-top: 40px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    color: var(--text);
+    font-size: 15px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+  p, li { color: var(--text-secondary); font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--text); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin: 16px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+  }
+  th {
+    color: var(--gold);
+    font-weight: 700;
+    background: var(--card);
+  }
+  a { color: var(--gold); }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="icon">✂️</div>
+    <h1>Benim Kuaförüm — Gizlilik Politikası</h1>
+    <p>Son güncelleme: 12 Temmuz 2026</p>
+  </header>
+
+  <p>Bu Gizlilik Politikası, <strong>Benim Kuaförüm</strong> mobil uygulamasının ("Uygulama") müşteri ve kuaför/berber (işletme sahibi) kullanıcılardan hangi verileri topladığını, bu verilerin nasıl kullanıldığını ve nasıl korunduğunu açıklamaktadır. Uygulamayı kullanarak bu politikada açıklanan uygulamaları kabul etmiş olursunuz.</p>
+
+  <h2>1. Veri Sorumlusu</h2>
+  <div class="card">
+    <p style="margin:0;"><strong>Uygulama Adı:</strong> Benim Kuaförüm<br>
+    <strong>Paket Adı:</strong> com.benimkuaforum.app<br>
+    <strong>İletişim:</strong> [E-posta adresinizi buraya ekleyin]</p>
+  </div>
+
+  <h2>2. Topladığımız Veriler</h2>
+
+  <h3>2.1 Müşteri Kullanıcılar</h3>
+  <table>
+    <tbody><tr><th>Veri</th><th>Amaç</th><th>Kaynak</th></tr>
+    <tr><td>Ad, soyad, telefon numarası</td><td>Randevu oluşturma ve randevu takibi</td><td>Kullanıcı tarafından girilir</td></tr>
+    <tr><td>Randevu bilgileri (tarih, saat, seçilen işlem, not)</td><td>Randevu yönetimi</td><td>Kullanıcı tarafından girilir</td></tr>
+    <tr><td>Kuaförle yapılan yazışmalar</td><td>Müşteri-kuaför iletişimi</td><td>Uygulama içi mesajlaşma</td></tr>
+    <tr><td>Bildirim (push) token</td><td>Randevu hatırlatma bildirimleri</td><td>Cihaz tarafından otomatik oluşturulur</td></tr>
+    <tr><td>Seçilen kuaför kimliği (barberId)</td><td>Hangi kuaförle işlem yapıldığını hatırlamak</td><td>QR kod okutma</td></tr>
+  </tbody></table>
+  <p>Müşteri profil bilgileri (ad, soyad, telefon) <strong>cihazınızda yerel olarak (AsyncStorage)</strong> saklanır; randevu ve mesaj verileri ise seçtiğiniz kuaförle ilişkilendirilerek bulut veritabanında (Firebase Firestore) tutulur.</p>
+
+  <h3>2.2 Kuaför / İşletme (Admin) Kullanıcılar</h3>
+  <table>
+    <tbody><tr><th>Veri</th><th>Amaç</th><th>Kaynak</th></tr>
+    <tr><td>E-posta ve şifre</td><td>Hesap oluşturma ve giriş (Firebase Authentication)</td><td>Kullanıcı tarafından girilir</td></tr>
+    <tr><td>Dükkan adı, adres, telefon</td><td>Müşterilere gösterilen işletme profili</td><td>Kullanıcı tarafından girilir</td></tr>
+    <tr><td>WhatsApp numarası, Instagram kullanıcı adı</td><td>Müşterilerin iletişime geçebilmesi (harici uygulamalara yönlendirme)</td><td>Kullanıcı tarafından girilir</td></tr>
+    <tr><td>Çalışma saatleri, koltuk/çalışan bilgileri</td><td>Randevu sisteminin işletilmesi</td><td>Kullanıcı tarafından girilir</td></tr>
+  </tbody></table>
+
+  <h3>2.3 Cihaz İzinleri</h3>
+  <ul>
+    <li><strong>Kamera:</strong> Yalnızca kuaförün QR kodunu okutmak için kullanılır. Fotoğraf veya video kaydedilmez, saklanmaz.</li>
+    <li><strong>Bildirimler:</strong> Randevu hatırlatmaları göndermek için kullanılır, isteğe bağlıdır ve reddedilebilir.</li>
+  </ul>
+
+  <h2>3. Verilerin Kullanım Amaçları</h2>
+  <ul>
+    <li>Randevu oluşturma, görüntüleme, güncelleme ve iptal etme işlevini sağlamak</li>
+    <li>Müşteri ile kuaför arasında uygulama içi mesajlaşmayı mümkün kılmak</li>
+    <li>Randevu hatırlatma bildirimleri göndermek</li>
+    <li>Kuaförün işletme profilini (adres, telefon, WhatsApp, Instagram) müşterilere göstermek</li>
+    <li>Hesap güvenliğini sağlamak (kuaför girişleri için)</li>
+  </ul>
+
+  <h2>4. Verilerin Paylaşımı</h2>
+  <p>Verileriniz reklam amacıyla üçüncü taraflarla <strong>satılmaz veya paylaşılmaz</strong>. Verileriniz yalnızca aşağıdaki durumlarda işlenir:</p>
+  <ul>
+    <li><strong>Google Firebase</strong> (Authentication, Firestore veritabanı, Cloud Messaging) — verilerin güvenli şekilde saklanması ve bildirim gönderimi için altyapı sağlayıcısı olarak kullanılır. Firebase'in kendi gizlilik politikasına <a href="https://firebase.google.com/support/privacy" target="_blank">buradan</a> ulaşabilirsiniz.</li>
+    <li><strong>WhatsApp, Instagram, telefon arama ve harita uygulamaları:</strong> İletişim sayfasındaki butonlara tıkladığınızda, ilgili bilgi (telefon numarası, kullanıcı adı, adres) yalnızca cihazınızdaki ilgili uygulamayı açmak için kullanılır; bu üçüncü taraf uygulamalarda geçirdiğiniz süre ve paylaştığınız veriler o uygulamaların kendi gizlilik politikalarına tabidir.</li>
+  </ul>
+  <p>Kuaförün girdiği müşteri randevu bilgileri (ad, soyad, telefon), yalnızca randevu aldığınız kuaför tarafından görüntülenebilir.</p>
+
+  <h2>5. Verilerin Saklanması ve Silinmesi</h2>
+  <ul>
+    <li>Müşteri profil bilgileri cihazınızda yerel olarak saklanır; uygulamayı kaldırdığınızda bu veriler cihazınızdan silinir.</li>
+    <li>Randevu ve mesaj verileri, ilgili kuaförün hesabı aktif olduğu sürece Firebase Firestore üzerinde saklanır.</li>
+    <li>Kuaför hesabınızı silmek veya verilerinizin tamamen kaldırılmasını talep etmek için bizimle iletişime geçebilirsiniz.</li>
+  </ul>
+
+  <h2>6. Veri Güvenliği</h2>
+  <p>Verileriniz, Google Firebase altyapısının sağladığı endüstri standardı şifreleme ve güvenlik önlemleriyle korunmaktadır. Kuaför hesapları e-posta/şifre ile korunur ve kayıt sonrası onay sürecine tabidir.</p>
+
+  <h2>7. Çocukların Gizliliği</h2>
+  <p>Uygulama, 13 yaş altındaki çocuklardan bilerek veri toplamamaktadır. Uygulamanın bu yaş grubuna yönelik özel bir işlevi bulunmamaktadır.</p>
+
+  <h2>8. Kullanıcı Hakları (KVKK ve GDPR Kapsamında)</h2>
+  <p>Türkiye'de 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında; verilerinize erişme, düzeltilmesini isteme, silinmesini talep etme ve işlenmesine itiraz etme hakkına sahipsiniz. Bu haklarınızı kullanmak için aşağıdaki iletişim bilgilerinden bize ulaşabilirsiniz.</p>
+
+  <h2>9. Politika Değişiklikleri</h2>
+  <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli değişiklikler bu sayfada yayımlanacak ve sayfanın üst kısmındaki "Son güncelleme" tarihi güncellenecektir.</p>
+
+  <h2>10. İletişim</h2>
+  <div class="card">
+    <p style="margin:0;">Bu Gizlilik Politikası veya kişisel verilerinizle ilgili sorularınız için:<br>
+    <strong>E-posta:</strong> [E-posta adresinizi buraya ekleyin]</p>
+  </div>
+
+  <footer>
+    © 2026 Benim Kuaförüm. Tüm hakları saklıdır.
+  </footer>
+
+</div>
+
+
+</body></html>
